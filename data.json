@@ -1,5 +1,5 @@
 {
-"generated": "2026-11-28T18:33:17+00:00",
+"generated": "2026-11-28T23:59:29+00:00",
 "rules": {
 "baseline": 1870,
 "proteinTrain": 120,
@@ -10,44 +10,6 @@
 "sleepNeed": 8.0
 },
 "days": [
-{
-"date": "2026-11-15",
-"d": "11-15",
-"hrv": 70,
-"rhr": 45,
-"shr": 48.375,
-"sl": 8,
-"dp": 1.1,
-"rem": 1.6,
-"aw": 1.8,
-"ctl": 75.4,
-"atl": 86.4,
-"tsb": -11,
-"tss": 59,
-"act": 793,
-"in": 2576,
-"bal": -67,
-"w": null,
-"lm": null,
-"rr": 13.9,
-"wk": [
-{
-"n": "Strength - net kcal",
-"t": "62m \u00b7 0km \u00b7 HR Avg:84 Max:127 \u00b7 N/A Power \u00b7 130kcal \u00b7 9TSS \u00b7 HR Zones: Z1:62m",
-"min": 62,
-"strength": true,
-"kcal": 130
-},
-{
-"n": "Woking Hardlopen",
-"t": "48m \u00b7 10.0km \u00b7 HR Avg:156 Max:174 \u00b7 N/A Power \u00b7 663kcal \u00b7 50TSS \u00b7 HR Zones: Z1:2m, Z2:27m, Z3:18m, Z4:1m",
-"min": 48,
-"strength": false,
-"kcal": 663
-}
-],
-"open": false
-},
 {
 "date": "2026-11-16",
 "d": "11-16",
@@ -468,8 +430,8 @@
 "tsb": -29.8,
 "tss": 220,
 "act": 2734,
-"in": null,
-"bal": null,
+"in": 4604,
+"bal": 20,
 "w": null,
 "lm": null,
 "rr": 14.6,
@@ -489,16 +451,39 @@
 "kcal": 2643
 }
 ],
+"open": false
+},
+{
+"date": "2026-11-29",
+"d": "11-29",
+"hrv": null,
+"rhr": null,
+"shr": null,
+"sl": null,
+"dp": null,
+"rem": null,
+"aw": null,
+"ctl": 82.5,
+"atl": 99.1,
+"tsb": -16.6,
+"tss": 0,
+"act": 0,
+"in": null,
+"bal": null,
+"w": null,
+"lm": null,
+"rr": null,
+"wk": [],
 "open": true
 }
 ],
 "intake": {
 "2026-11-28": {
-"kcal": 3098,
-"carbs": 552.7,
-"protein": 85.3,
-"fat": 53.9,
-"updated": "2026-11-28T15:22:00.000Z"
+"kcal": 4604,
+"carbs": 800.8,
+"protein": 120,
+"fat": 102.3,
+"updated": "2026-11-28T21:30:00.000Z"
 },
 "2026-11-27": {
 "kcal": 4193,
