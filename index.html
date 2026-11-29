@@ -186,7 +186,7 @@ const prot=today.act>0?R.proteinTrain:R.proteinRest, fat=Math.max(R.fatFloor||0,
 $("macros").innerHTML=[["Carbs",it.carbs,carbs],["Protein",it.protein,prot],["Fat",it.fat,fat]].map(([n,l,v])=>`<div class="macro"><span>${n}</span><b>${l==null?"—":Math.round(l)}</b><small> / ${v} g</small></div>`).join("");
 
 // today
-$("todaybox").innerHTML=`<div class="fuelrow" style="margin:0 0 6px"><span><b>${has(today.ld)?Math.round(today.ld):"—"}</b><span class="unit">load</span></span><span><b>${today.act.toLocaleString()}</b><span class="unit">kcal burned</span></span><span><b>${has(today.tsb)?(today.tsb>0?"+":"")+today.tsb:"—"}</b><span class="unit">form</span></span></div>`+
+$("todaybox").innerHTML=`<div class="fuelrow" style="margin:0 0 6px"><span><b>${has(today.ld)?Math.round(today.ld):"—"}</b><span class="unit">load</span></span><span><b>${today.act.toLocaleString()}</b><span class="unit">kcal burned</span></span></div>`+
  ((today.wk&&today.wk.length)?today.wk.map(w=>`<div style="padding:8px 0;border-top:1px solid var(--line)"><b style="font:600 18px var(--num)">${w.n}</b><div style="color:var(--ink2);font-size:14px">${w.t}</div></div>`).join(""):`<div style="color:var(--ink2)">Nothing logged yet.</div>`);
 
 // overnight strip
@@ -208,8 +208,8 @@ $("stages").innerHTML=`<div class="stages">${[["Deep",today.dp,"var(--ink)"],["R
 }
 
 // last 7 days
-(()=>{const wk=days.slice(-7);const mins=wk.reduce((a,d)=>a+(d.wk||[]).reduce((b,w)=>b+(w.min||0),0),0);const n=wk.reduce((a,d)=>a+(d.wk||[]).length,0);const tss=wk.reduce((a,d)=>a+(d.tss||0),0);const kcal=wk.reduce((a,d)=>a+(d.act||0),0);const ld=wk.reduce((a,d)=>a+(d.ld||0),0);const sn=wk.filter(d=>has(d.sl));const avs=sn.length?(sn.reduce((a,d)=>a+d.sl,0)/sn.length).toFixed(1)+" h":"—";
- $("week").innerHTML=[["Sessions",n],["Hours",(mins/60).toFixed(1)],["Load",Math.round(ld).toLocaleString()],["TSS",tss],["kcal burned",kcal.toLocaleString()],["Avg sleep",avs]].map(([k,v])=>`<div class="cell"><span>${k}</span><b>${v}</b></div>`).join("");})();
+(()=>{const wk=days.slice(-7);const mins=wk.reduce((a,d)=>a+(d.wk||[]).reduce((b,w)=>b+(w.min||0),0),0);const tss=wk.reduce((a,d)=>a+(d.tss||0),0);const kcal=wk.reduce((a,d)=>a+(d.act||0),0);const ld=wk.reduce((a,d)=>a+(d.ld||0),0);
+ $("week").innerHTML=[["Fitness",has(sc.fit)?Math.round(sc.fit):"—"],["Form",has(sc.form)?(sc.form>0?"+":"")+Math.round(sc.form):"—"],["Load",Math.round(ld).toLocaleString()],["TSS",tss],["Hours",(mins/60).toFixed(1)],["kcal burned",kcal.toLocaleString()]].map(([k,v])=>`<div class="cell"><span>${k}</span><b>${v}</b></div>`).join("");})();
 
 // history table
 const cols=[["Day",d=>d.d.slice(3)+"/"+d.d.slice(0,2)],["Rec",d=>(d.sc&&has(d.sc.rec))?d.sc.rec:"—"],["HRV",d=>d.hrv??"—"],["Slp HR",d=>has(d.shr)?d.shr.toFixed(1):"—"],["Sleep",d=>has(d.sl)?d.sl.toFixed(1):"—"],["Deep",d=>has(d.dp)?d.dp.toFixed(1):"—"],["Load",d=>has(d.ld)?Math.round(d.ld):"—"],["In",d=>d.in??"—"],["Bal",d=>d.bal==null?"—":(d.bal>0?"+":"")+d.bal],["Wt",d=>d.w??"—"]];
