@@ -61,7 +61,19 @@ section h2{font:600 17px var(--num);color:var(--ink);margin:0 0 12px;letter-spac
 .stages b small{font:500 12px var(--txt);color:var(--ink2);margin-left:2px}
 .stages em{font-style:normal;font-size:13px;color:var(--ink2)}
 /* own scores */
-.scores{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.scores{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+/* fitness section */
+.fit3{display:grid;grid-template-columns:repeat(3,1fr)}
+.fit3 .cell{border-bottom:0}
+.ghead{display:flex;justify-content:space-between;align-items:baseline;margin-top:14px;font-size:13px;color:var(--ink2)}
+.ghead b{font:600 17px var(--num)}
+.gauge{position:relative;display:flex;height:14px;margin:8px 0 4px}
+.gauge i{display:block;height:100%}
+.gauge i:first-child{border-radius:3px 0 0 3px}
+.gauge i.last{border-radius:0 3px 3px 0}
+.gauge .mk{position:absolute;top:-5px;width:4px;height:24px;background:var(--ink);border-radius:2px;transform:translateX(-50%);box-shadow:0 0 0 2px var(--panel)}
+.glab{display:flex;font-size:10.5px;color:var(--ink2)}
+.glab span{text-align:center;white-space:nowrap;overflow:hidden}
 .score span{display:block;color:var(--ink2);font-size:12px;white-space:nowrap;letter-spacing:-.2px}
 .score b{display:block;font:600 36px/1.05 var(--num)}
 .score .bar{height:4px;background:#222;border-radius:2px;overflow:hidden;margin-top:5px}
@@ -90,6 +102,12 @@ svg{display:block;width:100%;height:auto}
   <section>
     <h2>SCORES</h2>
     <div class="scores" id="scores"></div>
+  </section>
+
+  <section>
+    <h2>FITNESS</h2>
+    <div class="fit3" id="fit3"></div>
+    <div id="gauges"></div>
   </section>
 
   <section>
@@ -163,9 +181,19 @@ const has=v=>v!=null;
 // own scores (29 Nov 2026): green 67+, amber 34-66, red below; load is a balance, not good/bad
 const sc=today.sc||{};
 const col=v=>v==null?"var(--ink2)":v>=67?"var(--ok)":v>=34?"var(--warn)":"var(--bad)";
-const lcol=v=>v==null?"var(--ink2)":v>85?"var(--bad)":v>=65?"var(--warn)":v>=35?"var(--ink)":"var(--ink2)";
-$("scores").innerHTML=[["Recovery",sc.rec,col],["Sleep",sc.sl,col],["Sleep bank",sc.bank,col],["Fuel",sc.fuel,col],["Load",sc.load,lcol]].map(([n,v,c])=>`<div class="score"><span>${n}</span><b style="color:${c(v)}">${v==null?"—":Math.round(v)}</b><div class="bar"><i style="width:${v==null?0:Math.max(3,v)}%;background:${c(v)}"></i></div></div>`).join("");
+$("scores").innerHTML=[["Recovery",sc.rec,col],["Sleep",sc.sl,col],["Sleep bank",sc.bank,col],["Fuel",sc.fuel,col]].map(([n,v,c])=>`<div class="score"><span>${n}</span><b style="color:${c(v)}">${v==null?"—":Math.round(v)}</b><div class="bar"><i style="width:${v==null?0:Math.max(3,v)}%;background:${c(v)}"></i></div></div>`).join("");
 const bankH=(sc.note||"").match(/bank ([+-]?\d+(?:\.\d+)?)h/);
+
+// fitness section (30 Nov 2026): load on the TSS scale; form zones as in intervals; load gauge = this week vs his normal
+const BLUE="#3B82F6",GREY="#6B6B6B";
+const FZ=[[-45,-30,"var(--bad)","High risk"],[-30,-10,"var(--ok)","Optimal"],[-10,5,GREY,"Grey zone"],[5,20,BLUE,"Fresh"],[20,30,"var(--warn)","Transition","Trans."]];
+const LZ=[[0.5,0.8,BLUE,"Easing off"],[0.8,1.15,"var(--ok)","Steady"],[1.15,1.35,"var(--warn)","Building"],[1.35,1.6,"var(--bad)","Big jump"]];
+const zoneOf=(Z,v)=>Z.find((z,i)=>v<z[1]||i===Z.length-1);
+const gauge=(Z,v)=>{const lo=Z[0][0],hi=Z[Z.length-1][1],p=Math.max(1.5,Math.min(98.5,(v-lo)/(hi-lo)*100));return `<div class="gauge">${Z.map((z,i)=>`<i class="${i===Z.length-1?"last":""}" style="width:${(z[1]-z[0])/(hi-lo)*100}%;background:${z[2]}"></i>`).join("")}<span class="mk" style="left:${p}%"></span></div><div class="glab">${Z.map(z=>`<span style="width:${(z[1]-z[0])/(hi-lo)*100}%">${z[4]||z[3]}</span>`).join("")}</div>`;};
+const rM=(sc.note||"").match(/load 7d\/28d (\d+(?:\.\d+)?)/); const ratio=rM?+rM[1]:(has(sc.load)?sc.load/100+0.5:null);
+const fz=has(sc.form)?zoneOf(FZ,sc.form):null, lz=ratio!=null?zoneOf(LZ,ratio):null;
+$("fit3").innerHTML=[["Fitness",has(sc.fit)?Math.round(sc.fit):"—",""],["Fatigue",has(sc.fat)?Math.round(sc.fat):"—",""],["Form",has(sc.form)?(sc.form>0?"+":"")+Math.round(sc.form):"—",fz?fz[2]:""]].map(([k,v,c])=>`<div class="cell"><span>${k}</span><b${c?` style="color:${c}"`:""}>${v}</b></div>`).join("");
+$("gauges").innerHTML=(fz?`<div class="ghead"><span>Form</span><b style="color:${fz[2]}">${fz[3]}</b></div>${gauge(FZ,sc.form)}`:"")+(lz?`<div class="ghead"><span>Load, this week vs your normal</span><b style="color:${lz[2]}">${lz[3]} ×${ratio.toFixed(2)}</b></div>${gauge(LZ,ratio)}`:"");
 
 // fuel
 const RMR_H=77.08;
@@ -186,7 +214,7 @@ const prot=today.act>0?R.proteinTrain:R.proteinRest, fat=Math.max(R.fatFloor||0,
 $("macros").innerHTML=[["Carbs",it.carbs,carbs],["Protein",it.protein,prot],["Fat",it.fat,fat]].map(([n,l,v])=>`<div class="macro"><span>${n}</span><b>${l==null?"—":Math.round(l)}</b><small> / ${v} g</small></div>`).join("");
 
 // today
-$("todaybox").innerHTML=`<div class="fuelrow" style="margin:0 0 6px"><span><b>${has(today.ld)?Math.round(today.ld):"—"}</b><span class="unit">load</span></span><span><b>${today.act.toLocaleString()}</b><span class="unit">kcal burned</span></span></div>`+
+$("todaybox").innerHTML=`<div class="fuelrow" style="margin:0 0 6px"><span><b>${has(today.ld)?Math.round(today.ld):"—"}</b><span class="unit">load</span></span><span><b>${((today.wk||[]).reduce((a,w)=>a+(w.min||0),0)/60).toFixed(1)}</b><span class="unit">hours</span></span><span><b>${today.act.toLocaleString()}</b><span class="unit">kcal burned</span></span></div>`+
  ((today.wk&&today.wk.length)?today.wk.map(w=>`<div style="padding:8px 0;border-top:1px solid var(--line)"><b style="font:600 18px var(--num)">${w.n}</b><div style="color:var(--ink2);font-size:14px">${w.t}</div></div>`).join(""):`<div style="color:var(--ink2)">Nothing logged yet.</div>`);
 
 // overnight strip
@@ -209,7 +237,7 @@ $("stages").innerHTML=`<div class="stages">${[["Deep",today.dp,"var(--ink)"],["R
 
 // last 7 days
 (()=>{const wk=days.slice(-7);const mins=wk.reduce((a,d)=>a+(d.wk||[]).reduce((b,w)=>b+(w.min||0),0),0);const tss=wk.reduce((a,d)=>a+(d.tss||0),0);const kcal=wk.reduce((a,d)=>a+(d.act||0),0);const ld=wk.reduce((a,d)=>a+(d.ld||0),0);
- $("week").innerHTML=[["Fitness",has(sc.fit)?Math.round(sc.fit):"—"],["Form",has(sc.form)?(sc.form>0?"+":"")+Math.round(sc.form):"—"],["Load",Math.round(ld).toLocaleString()],["TSS",tss],["Hours",(mins/60).toFixed(1)],["kcal burned",kcal.toLocaleString()]].map(([k,v])=>`<div class="cell"><span>${k}</span><b>${v}</b></div>`).join("");})();
+ $("week").innerHTML=[["Load",Math.round(ld).toLocaleString()],["TSS, bike",tss],["Hours",(mins/60).toFixed(1)],["kcal burned",kcal.toLocaleString()]].map(([k,v])=>`<div class="cell"><span>${k}</span><b>${v}</b></div>`).join("");})();
 
 // history table
 const cols=[["Day",d=>d.d.slice(3)+"/"+d.d.slice(0,2)],["Rec",d=>(d.sc&&has(d.sc.rec))?d.sc.rec:"—"],["HRV",d=>d.hrv??"—"],["Slp HR",d=>has(d.shr)?d.shr.toFixed(1):"—"],["Sleep",d=>has(d.sl)?d.sl.toFixed(1):"—"],["Deep",d=>has(d.dp)?d.dp.toFixed(1):"—"],["Load",d=>has(d.ld)?Math.round(d.ld):"—"],["In",d=>d.in??"—"],["Bal",d=>d.bal==null?"—":(d.bal>0?"+":"")+d.bal],["Wt",d=>d.w??"—"]];
