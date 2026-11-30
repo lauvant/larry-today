@@ -1,5 +1,5 @@
 {
-"generated": "2026-11-30T03:00:01+00:00",
+"generated": "2026-11-30T13:00:06+00:00",
 "rules": {
 "baseline": 1870,
 "proteinTrain": 120,
@@ -456,28 +456,43 @@
 {
 "date": "2026-11-30",
 "d": "11-30",
-"hrv": 29,
-"rhr": 48,
-"shr": 52.25,
-"sl": 2.5,
-"dp": 0.7,
-"rem": 0.3,
-"aw": 0.5,
-"ctl": 80.6,
-"atl": 85.9,
-"tsb": -5.3,
+"hrv": 53,
+"rhr": 45,
+"shr": 48.75,
+"sl": 7,
+"dp": 1.2,
+"rem": 1.8,
+"aw": 1.2,
+"ctl": 81.8,
+"atl": 92.8,
+"tsb": -11,
 "tss": 0,
-"act": 0,
+"act": 695,
 "in": null,
 "bal": null,
 "w": null,
 "lm": null,
-"rr": null,
-"wk": [],
+"rr": 14.8,
+"wk": [
+{
+"n": "Motorsport - net kcal",
+"t": "139m \u00b7 0km \u00b7 HR Avg:116 Max:145 \u00b7 N/A Power \u00b7 695kcal \u00b7 N/ATSS \u00b7 HR Zones: Z1:124m, Z2:2m",
+"min": 139,
+"strength": false,
+"kcal": 695
+}
+],
 "open": true
 }
 ],
 "intake": {
+"2026-11-30": {
+"kcal": 1479,
+"carbs": 225.1,
+"protein": 50.8,
+"fat": 39.8,
+"updated": "2026-11-30T11:45:00.000Z"
+},
 "2026-11-29": {
 "kcal": 1633,
 "carbs": 200,
@@ -491,13 +506,6 @@
 "protein": 120,
 "fat": 102.3,
 "updated": "2026-11-28T21:30:00.000Z"
-},
-"2026-11-27": {
-"kcal": 4193,
-"carbs": 683.1,
-"protein": 142.6,
-"fat": 94.8,
-"updated": "2026-11-27T19:40:00.000Z"
 }
 }
 }
