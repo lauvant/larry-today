@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-01T03:35:34+00:00",
+"generated": "2026-12-01T21:56:38+00:00",
 "rules": {
 "baseline": 1870,
 "proteinTrain": 120,
@@ -456,28 +456,50 @@
 {
 "date": "2026-12-01",
 "d": "12-01",
-"hrv": 82,
-"rhr": 47,
-"shr": 50.625,
-"sl": 3.8,
-"dp": 1.1,
-"rem": 0.9,
-"aw": 1.3,
-"ctl": 80.9,
-"atl": 85.4,
-"tsb": -4.5,
+"hrv": 80,
+"rhr": 45,
+"shr": 49,
+"sl": 8,
+"dp": 1.4,
+"rem": 1.3,
+"aw": 1.9,
+"ctl": 83.6,
+"atl": 101.1,
+"tsb": -17.5,
 "tss": 0,
-"act": 0,
-"in": null,
-"bal": null,
+"act": 1447,
+"in": 2852,
+"bal": -445,
 "w": null,
 "lm": null,
-"rr": 14.9,
-"wk": [],
+"rr": 14.6,
+"wk": [
+{
+"n": "Motorsport - net kcal",
+"t": "123m \u00b7 0km \u00b7 HR Avg:132 Max:153 \u00b7 N/A Power \u00b7 848kcal \u00b7 N/ATSS \u00b7 HR Zones: Z1:84m, Z2:38m",
+"min": 123,
+"strength": false,
+"kcal": 848
+},
+{
+"n": "Jerez de la Frontera Hardlopen - net kcal",
+"t": "47m \u00b7 10.0km \u00b7 HR Avg:151 Max:169 \u00b7 N/A Power \u00b7 599kcal \u00b7 N/ATSS \u00b7 HR Zones: Z1:2m, Z2:32m, Z3:13m",
+"min": 47,
+"strength": false,
+"kcal": 599
+}
+],
 "open": true
 }
 ],
 "intake": {
+"2026-12-01": {
+"kcal": 2852,
+"carbs": 438.2,
+"protein": 150.2,
+"fat": 49,
+"updated": "2026-12-01T20:30:00.000Z"
+},
 "2026-11-30": {
 "kcal": 3071,
 "carbs": 466.1,
@@ -491,13 +513,6 @@
 "protein": 122.1,
 "fat": 35.6,
 "updated": "2026-11-29T20:30:00.000Z"
-},
-"2026-11-28": {
-"kcal": 4604,
-"carbs": 800.8,
-"protein": 120,
-"fat": 102.3,
-"updated": "2026-11-28T21:30:00.000Z"
 }
 }
 }
