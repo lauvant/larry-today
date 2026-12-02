@@ -188,21 +188,21 @@ const bankH=(sc.note||"").match(/bank ([+-]?\d+(?:\.\d+)?)h/);
 // fitness section (30 Nov 2026): load on the TSS scale; form zones as in intervals; load gauge = this week vs his normal
 const BLUE="#3B82F6",GREY="#6B6B6B";
 const FZ=[[-45,-30,"var(--bad)","High risk"],[-30,-10,"var(--ok)","Optimal"],[-10,5,GREY,"Grey zone"],[5,20,BLUE,"Fresh"],[20,30,"var(--warn)","Transition","Trans."]];
-const LZ=[[0.5,0.8,BLUE,"Easing off"],[0.8,1.15,"var(--ok)","Steady"],[1.15,1.35,"var(--warn)","Building"],[1.35,1.6,"var(--bad)","Big jump"]];
+const LZ=[[0,0.6,BLUE,"Easy"],[0.6,1.4,"var(--ok)","Normal"],[1.4,2.4,"var(--warn)","Big"],[2.4,3.4,"var(--bad)","Very big"]];
 const zoneOf=(Z,v)=>Z.find((z,i)=>v<z[1]||i===Z.length-1);
 const gauge=(Z,v)=>{const lo=Z[0][0],hi=Z[Z.length-1][1],p=Math.max(1.5,Math.min(98.5,(v-lo)/(hi-lo)*100));return `<div class="gauge">${Z.map((z,i)=>`<i class="${i===Z.length-1?"last":""}" style="width:${(z[1]-z[0])/(hi-lo)*100}%;background:${z[2]}"></i>`).join("")}<span class="mk" style="left:${p}%"></span></div><div class="glab">${Z.map(z=>`<span style="width:${(z[1]-z[0])/(hi-lo)*100}%">${z[4]||z[3]}</span>`).join("")}</div>`;};
-const rM=(sc.note||"").match(/load 7d\/28d (\d+(?:\.\d+)?)/); const ratio=rM?+rM[1]:(has(sc.load)?sc.load/100+0.5:null);
+const ratio=(has(sc.fit)&&sc.fit>0)?(today.ld||0)/sc.fit:null;   // today vs a normal day (fitness = average daily load, 6 weeks)
 const fz=has(sc.form)?zoneOf(FZ,sc.form):null, lz=ratio!=null?zoneOf(LZ,ratio):null;
 const fitPrev=(days[days.length-8]&&days[days.length-8].sc)?days[days.length-8].sc.fit:null, fitD=(has(sc.fit)&&has(fitPrev))?sc.fit-fitPrev:null;
 const fitArrow=fitD==null?"":fitD>1.5?`<i style="color:var(--ok)">▲ up</i>`:fitD<-1.5?`<i style="color:var(--bad)">▼ down</i>`:`<i style="color:var(--ink2)">▶ holding</i>`;
 const ld7=days.slice(-7).reduce((a,d)=>a+(d.ld||0),0);
 $("fit3").innerHTML=[["Fitness",(has(sc.fit)?Math.round(sc.fit):"—")+fitArrow,""],["Load, 7 days",Math.round(ld7).toLocaleString(),""],["Form",has(sc.form)?(sc.form>0?"+":"")+Math.round(sc.form):"—",fz?fz[2]:""]].map(([k,v,c])=>`<div class="cell"><span>${k}</span><b${c?` style="color:${c}"`:""}>${v}</b></div>`).join("");
-$("gauges").innerHTML=(fz?`<div class="ghead"><span>Form</span><b style="color:${fz[2]}">${fz[3]}</b></div>${gauge(FZ,sc.form)}`:"")+(lz?`<div class="ghead"><span>Load, this week vs your normal</span><b style="color:${lz[2]}">${lz[3]} ×${ratio.toFixed(2)}</b></div>${gauge(LZ,ratio)}`:"");
+$("gauges").innerHTML=(fz?`<div class="ghead"><span>Form</span><b style="color:${fz[2]}">${fz[3]}</b></div>${gauge(FZ,sc.form)}`:"")+(lz?`<div class="ghead"><span>Today's load vs a normal day</span><b style="color:${lz[2]}">${(today.ld||0)>0?lz[3]+" ×"+ratio.toFixed(1):"Rest so far"}</b></div>${gauge(LZ,ratio)}`:"");
 
 // fuel
 // 30 Nov 2026: the Log stores net kcal for every session, so nothing is subtracted here any more
 const netAct=d=>d.act||0;
-const clean=s=>String(s||"").replace(/ - net kcal/g,"").replace(/ · 0km/,"").replace(/ · N\/A Power/,"").replace(/ · N\/ATSS/,"").replace(/HR Avg:(\d+) Max:(\d+)/,"HR $1 avg, $2 max");
+const clean=s=>String(s||"").replace(/ - net kcal/g,"").replace(/ · 0km/,"").replace(/ · N\/A Power/,"").replace(/ · N\/ATSS/,"").replace(/HR Avg:(\d+) Max:(\d+)/,"HR $1 avg, $2 max").replace(/(\d+)TSS · Load:\d+/,"$1 TSS").replace(/(\d+)TSS/,"$1 TSS").replace(/Load:(\d+)/,"load $1");
 const hm=iso=>{if(!iso) return ""; const t=new Date(iso.length<=5?"":iso); return isNaN(t)?iso:t.toLocaleTimeString([],{hour:"2-digit",minute:"2-digit"});};
 const it=(DATA.intake&&DATA.intake[today.date])||{}; const target=R.baseline+netAct(today), eaten=it.kcal??0;
 $("fill").style.width=Math.min(100,eaten/target*100)+"%";
