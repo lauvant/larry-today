@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-05T01:11:45+00:00",
+"generated": "2026-12-05T08:58:54+00:00",
 "rules": {
 "baseline": 1870,
 "proteinTrain": 120,
@@ -442,28 +442,43 @@
 {
 "date": "2026-12-05",
 "d": "12-05",
-"hrv": null,
-"rhr": null,
-"shr": null,
-"sl": null,
-"dp": null,
-"rem": null,
-"aw": null,
-"ctl": 81.5,
-"atl": 82.5,
-"tsb": -1,
+"hrv": 71,
+"rhr": 45,
+"shr": 49.25,
+"sl": 6.9,
+"dp": 1.2,
+"rem": 1.3,
+"aw": 1.7,
+"ctl": 83,
+"atl": 91.2,
+"tsb": -8.2,
 "tss": 0,
-"act": 0,
+"act": 745,
 "in": null,
 "bal": null,
 "w": null,
 "lm": null,
-"rr": null,
-"wk": [],
+"rr": 13.9,
+"wk": [
+{
+"n": "Waiblingen Hardlopen - net kcal",
+"t": "60m \u00b7 12.8km \u00b7 HR Avg:149 Max:159 \u00b7 N/A Power \u00b7 745kcal \u00b7 N/ATSS \u00b7 Load:69 \u00b7 HR Zones: Z1:2m, Z2:55m, Z3:2m",
+"min": 60,
+"strength": false,
+"kcal": 745
+}
+],
 "open": true
 }
 ],
 "intake": {
+"2026-12-05": {
+"kcal": 160,
+"carbs": 40,
+"protein": 0,
+"fat": 0,
+"updated": "2026-12-05T08:43:00.000Z"
+},
 "2026-12-04": {
 "kcal": 3061,
 "carbs": 483.7,
@@ -477,13 +492,6 @@
 "protein": 118.4,
 "fat": 72.3,
 "updated": "2026-12-03T20:55:00.000Z"
-},
-"2026-12-02": {
-"kcal": 2185,
-"carbs": 283.6,
-"protein": 123.3,
-"fat": 56.3,
-"updated": "2026-12-03T06:50:00.000Z"
 }
 }
 }
