@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-05T23:28:17+00:00",
+"generated": "2026-12-06T04:08:51+00:00",
 "rules": {
 "baseline": 1870,
 "proteinTrain": 120,
@@ -442,13 +442,13 @@
 {
 "date": "2026-12-06",
 "d": "12-06",
-"hrv": null,
-"rhr": null,
-"shr": null,
-"sl": null,
-"dp": null,
-"rem": null,
-"aw": null,
+"hrv": 79,
+"rhr": 49,
+"shr": 50.125,
+"sl": 1.5,
+"dp": 0.5,
+"rem": 0.2,
+"aw": 0.3,
 "ctl": 81.1,
 "atl": 79.1,
 "tsb": 2,
