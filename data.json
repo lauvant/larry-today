@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-06T13:20:04+00:00",
+"generated": "2026-12-06T21:23:50+00:00",
 "rules": {
 "baseline": 1870,
 "proteinTrain": 120,
@@ -449,27 +449,42 @@
 "dp": 0.7,
 "rem": 1.2,
 "aw": 1.4,
-"ctl": 81.1,
-"atl": 79.1,
-"tsb": 2,
-"tss": 0,
-"act": 0,
+"ctl": 81.7,
+"atl": 82.8,
+"tsb": -1.1,
+"tss": 23,
+"act": 374,
 "in": null,
 "bal": null,
 "w": null,
 "lm": null,
 "rr": 14.4,
-"wk": [],
+"wk": [
+{
+"n": "Zwift - Flat Route in Watopia - net kcal",
+"t": "30m \u00b7 18.1km \u00b7 HR Avg:133 Max:143 \u00b7 201W NP \u00b7 304kcal \u00b7 23TSS \u00b7 Load:23 \u00b7 HR Zones: Z1:27m, Z2:4m \u00b7 Power Zones: Z1:12m, Z2:18m",
+"min": 30,
+"strength": false,
+"kcal": 304
+},
+{
+"n": "Strength - net kcal",
+"t": "59m \u00b7 0km \u00b7 HR Avg:71 Max:123 \u00b7 N/A Power \u00b7 70kcal \u00b7 N/ATSS \u00b7 Load:7 \u00b7 HR Zones: Z1:6m",
+"min": 59,
+"strength": true,
+"kcal": 70
+}
+],
 "open": true
 }
 ],
 "intake": {
 "2026-12-06": {
-"kcal": 1083,
-"carbs": 153,
-"protein": 63.2,
-"fat": 21.7,
-"updated": "2026-12-06T13:13:00.000Z"
+"kcal": 2230,
+"carbs": 327,
+"protein": 111.9,
+"fat": 49,
+"updated": "2026-12-06T18:41:00.000Z"
 },
 "2026-12-05": {
 "kcal": 2581,
