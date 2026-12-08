@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-07T12:07:06+00:00",
+"generated": "2026-12-08T01:53:45+00:00",
 "rules": {
 "baseline": 1870,
 "proteinTrain": 120,
@@ -10,44 +10,6 @@
 "sleepNeed": 8.0
 },
 "days": [
-{
-"date": "2026-11-24",
-"d": "11-24",
-"hrv": 49,
-"rhr": 45,
-"shr": 48.625,
-"sl": 7.2,
-"dp": 1.4,
-"rem": 1.5,
-"aw": 1.6,
-"ctl": 79.1,
-"atl": 87.9,
-"tsb": -8.8,
-"tss": 60,
-"act": 705,
-"in": 2326,
-"bal": -229,
-"w": null,
-"lm": null,
-"rr": 14.9,
-"wk": [
-{
-"n": "Motorsport - net kcal",
-"t": "130m \u00b7 0km \u00b7 HR Avg:109 Max:139 \u00b7 N/A Power \u00b7 572kcal \u00b7 40TSS \u00b7 HR Zones: Z1:130m",
-"min": 130,
-"strength": false,
-"kcal": 572
-},
-{
-"n": "Portim\u00e3o Motorsport - net kcal",
-"t": "41m \u00b7 5.6km \u00b7 HR Avg:110 Max:146 \u00b7 N/A Power \u00b7 133kcal \u00b7 20TSS \u00b7 HR Zones: Z1:33m, Z2:6m, Z3:1m",
-"min": 41,
-"strength": false,
-"kcal": 133
-}
-],
-"open": false
-},
 {
 "date": "2026-11-25",
 "d": "11-25",
@@ -464,27 +426,58 @@
 "dp": 1.6,
 "rem": 1.5,
 "aw": 1.7,
-"ctl": 79.8,
-"atl": 71.8,
-"tsb": 8,
+"ctl": 86.6,
+"atl": 110,
+"tsb": -23.4,
+"tss": 287,
+"act": 3484,
+"in": 4625,
+"bal": -709,
+"w": 71.4,
+"lm": 63.8,
+"rr": 14.3,
+"wk": [
+{
+"n": "Morning Ride - net kcal",
+"t": "267m \u00b7 139.5km \u00b7 HR Avg:N/A Max:N/A \u00b7 241W NP \u00b7 3484kcal \u00b7 287TSS \u00b7 Load:287 \u00b7 Power Zones: Z1:71m, Z2:93m, Z3:39m, Z4:29m, Z5:21m, Z6:14m, Z7:51m",
+"min": 267,
+"strength": false,
+"kcal": 3484
+}
+],
+"open": false
+},
+{
+"date": "2026-12-08",
+"d": "12-08",
+"hrv": 63,
+"rhr": 52,
+"shr": 53.375,
+"sl": 1.5,
+"dp": 0.5,
+"rem": 0.1,
+"aw": 0.2,
+"ctl": 84.5,
+"atl": 95.3,
+"tsb": -10.8,
 "tss": 0,
 "act": 0,
 "in": null,
 "bal": null,
-"w": 71.4,
-"lm": 63.8,
-"rr": 14.3,
+"w": null,
+"lm": null,
+"rr": null,
 "wk": [],
 "open": true
 }
 ],
 "intake": {
 "2026-12-07": {
-"kcal": 863,
-"carbs": 145.7,
-"protein": 24.6,
-"fat": 16.9,
-"updated": "2026-12-07T06:39:00.000Z"
+"kcal": 4625,
+"carbs": 767.1,
+"protein": 152.2,
+"fat": 93.3,
+"updated": "2026-12-07T20:14:00.000Z"
 },
 "2026-12-06": {
 "kcal": 2230,
