@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-09T07:56:01+00:00",
+"generated": "2026-12-09T22:54:21+00:00",
 "rules": {
 "baseline": 1870,
 "proteinTrain": 120,
@@ -435,28 +435,57 @@
 {
 "date": "2026-12-09",
 "d": "12-09",
-"hrv": 57,
+"hrv": 52,
 "rhr": 44,
-"shr": 48,
-"sl": 5,
-"dp": 1.4,
-"rem": 0.9,
-"aw": 1.3,
-"ctl": 82.5,
-"atl": 82.6,
-"tsb": -0.1,
+"shr": 48.125,
+"sl": 7.2,
+"dp": 1.6,
+"rem": 1.1,
+"aw": 1.4,
+"ctl": 84.2,
+"atl": 91.8,
+"tsb": -7.6,
 "tss": 0,
-"act": 0,
+"act": 850,
 "in": null,
 "bal": null,
 "w": null,
 "lm": null,
 "rr": 14.3,
-"wk": [],
+"wk": [
+{
+"n": "Daytona Beach Activiteit met tijdmeting - net kcal",
+"t": "0m \u00b7 0km \u00b7 HR Avg:58 Max:60 \u00b7 N/A Power \u00b7 1kcal \u00b7 0TSS \u00b7 Load:0",
+"min": 0,
+"strength": false,
+"kcal": 1
+},
+{
+"n": "Strength - net kcal",
+"t": "60m \u00b7 0km \u00b7 HR Avg:84 Max:128 \u00b7 N/A Power \u00b7 132kcal \u00b7 N/ATSS \u00b7 Load:13 \u00b7 HR Zones: Z1:12m",
+"min": 60,
+"strength": true,
+"kcal": 132
+},
+{
+"n": "Ormond Beach Hardlopen - net kcal",
+"t": "57m \u00b7 12.0km \u00b7 HR Avg:151 Max:160 \u00b7 N/A Power \u00b7 717kcal \u00b7 N/ATSS \u00b7 Load:69 \u00b7 HR Zones: Z1:3m, Z2:45m, Z3:10m",
+"min": 57,
+"strength": false,
+"kcal": 717
+}
+],
 "open": true
 }
 ],
 "intake": {
+"2026-12-09": {
+"kcal": 1333,
+"carbs": 206.5,
+"protein": 61.7,
+"fat": 29.1,
+"updated": "2026-12-09T19:44:00.000Z"
+},
 "2026-12-08": {
 "kcal": 1805,
 "carbs": 185.5,
@@ -470,13 +499,6 @@
 "protein": 152.2,
 "fat": 93.3,
 "updated": "2026-12-07T20:14:00.000Z"
-},
-"2026-12-06": {
-"kcal": 2230,
-"carbs": 327,
-"protein": 111.9,
-"fat": 49,
-"updated": "2026-12-07T07:55:00.000Z"
 }
 }
 }
