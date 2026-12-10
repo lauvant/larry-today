@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-09T22:54:21+00:00",
+"generated": "2026-12-10T10:53:38+00:00",
 "rules": {
 "baseline": 1870,
 "proteinTrain": 120,
@@ -10,37 +10,6 @@
 "sleepNeed": 8.0
 },
 "days": [
-{
-"date": "2026-11-26",
-"d": "11-26",
-"hrv": 74,
-"rhr": 43,
-"shr": 48.5,
-"sl": 3.9,
-"dp": 1,
-"rem": 0.7,
-"aw": 0.3,
-"ctl": 78.2,
-"atl": 81.3,
-"tsb": -3.1,
-"tss": 72,
-"act": 1173,
-"in": 3551,
-"bal": 528,
-"w": 70.8,
-"lm": 62.6,
-"rr": 14.1,
-"wk": [
-{
-"n": "Afternoon Ride",
-"t": "88m \u00b7 42.6km \u00b7 HR Avg:140 Max:164 \u00b7 210W NP \u00b7 1173kcal \u00b7 72TSS \u00b7 HR Zones: Z1:27m, Z2:60m, Z3:1m \u00b7 Power Zones: Z1:20m, Z2:62m, Z3:5m, Z7:3m",
-"min": 88,
-"strength": false,
-"kcal": 1173
-}
-],
-"open": false
-},
 {
 "date": "2026-11-27",
 "d": "11-27",
@@ -447,8 +416,8 @@
 "tsb": -7.6,
 "tss": 0,
 "act": 850,
-"in": null,
-"bal": null,
+"in": 2376,
+"bal": -344,
 "w": null,
 "lm": null,
 "rr": 14.3,
@@ -475,16 +444,46 @@
 "kcal": 717
 }
 ],
+"open": false
+},
+{
+"date": "2026-12-10",
+"d": "12-10",
+"hrv": 62,
+"rhr": 45,
+"shr": 48.25,
+"sl": 7.2,
+"dp": 1.4,
+"rem": 1.3,
+"aw": 0.9,
+"ctl": 82.2,
+"atl": 79.6,
+"tsb": 2.6,
+"tss": 0,
+"act": 0,
+"in": null,
+"bal": null,
+"w": null,
+"lm": null,
+"rr": 14.5,
+"wk": [],
 "open": true
 }
 ],
 "intake": {
+"2026-12-10": {
+"kcal": 220,
+"carbs": 44.5,
+"protein": 6,
+"fat": 1.5,
+"updated": "2026-12-10T10:50:00.000Z"
+},
 "2026-12-09": {
-"kcal": 1333,
-"carbs": 206.5,
-"protein": 61.7,
-"fat": 29.1,
-"updated": "2026-12-09T19:44:00.000Z"
+"kcal": 2376,
+"carbs": 312.5,
+"protein": 124.2,
+"fat": 64.1,
+"updated": "2026-12-10T01:20:00.000Z"
 },
 "2026-12-08": {
 "kcal": 1805,
@@ -492,13 +491,6 @@
 "protein": 132.6,
 "fat": 52.7,
 "updated": "2026-12-08T23:29:00.000Z"
-},
-"2026-12-07": {
-"kcal": 4625,
-"carbs": 767.1,
-"protein": 152.2,
-"fat": 93.3,
-"updated": "2026-12-07T20:14:00.000Z"
 }
 }
 }
