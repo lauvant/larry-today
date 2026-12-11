@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-10T10:53:38+00:00",
+"generated": "2026-12-11T03:57:46+00:00",
 "rules": {
 "baseline": 1870,
 "proteinTrain": 120,
@@ -10,37 +10,6 @@
 "sleepNeed": 8.0
 },
 "days": [
-{
-"date": "2026-11-27",
-"d": "11-27",
-"hrv": 57,
-"rhr": 48,
-"shr": 52,
-"sl": 7.4,
-"dp": 1.3,
-"rem": 1.7,
-"aw": 1.2,
-"ctl": 81.2,
-"atl": 98,
-"tsb": -16.8,
-"tss": 207,
-"act": 2566,
-"in": 4193,
-"bal": -223,
-"w": null,
-"lm": null,
-"rr": 14.9,
-"wk": [
-{
-"n": "Morning Ride",
-"t": "203m \u00b7 108.7km \u00b7 HR Avg:149 Max:192 \u00b7 235W NP \u00b7 2566kcal \u00b7 207TSS \u00b7 HR Zones: Z1:67m, Z2:58m, Z3:27m, Z4:31m, Z5:18m, Z6:1m \u00b7 Power Zones: Z1:88m, Z2:31m, Z3:26m, Z4:29m, Z5:21m, Z6:8m, Z7:42m",
-"min": 203,
-"strength": false,
-"kcal": 2566
-}
-],
-"open": false
-},
 {
 "date": "2026-11-28",
 "d": "11-28",
@@ -415,20 +384,13 @@
 "atl": 91.8,
 "tsb": -7.6,
 "tss": 0,
-"act": 850,
+"act": 849,
 "in": 2376,
-"bal": -344,
+"bal": -343,
 "w": null,
 "lm": null,
 "rr": 14.3,
 "wk": [
-{
-"n": "Daytona Beach Activiteit met tijdmeting - net kcal",
-"t": "0m \u00b7 0km \u00b7 HR Avg:58 Max:60 \u00b7 N/A Power \u00b7 1kcal \u00b7 0TSS \u00b7 Load:0",
-"min": 0,
-"strength": false,
-"kcal": 1
-},
 {
 "n": "Strength - net kcal",
 "t": "60m \u00b7 0km \u00b7 HR Avg:84 Max:128 \u00b7 N/A Power \u00b7 132kcal \u00b7 N/ATSS \u00b7 Load:13 \u00b7 HR Zones: Z1:12m",
@@ -437,7 +399,7 @@
 "kcal": 132
 },
 {
-"n": "Ormond Beach Hardlopen - net kcal",
+"n": "Ormond Beach Run - net kcal",
 "t": "57m \u00b7 12.0km \u00b7 HR Avg:151 Max:160 \u00b7 N/A Power \u00b7 717kcal \u00b7 N/ATSS \u00b7 Load:69 \u00b7 HR Zones: Z1:3m, Z2:45m, Z3:10m",
 "min": 57,
 "strength": false,
@@ -456,27 +418,72 @@
 "dp": 1.4,
 "rem": 1.3,
 "aw": 0.9,
-"ctl": 82.2,
-"atl": 79.6,
-"tsb": 2.6,
+"ctl": 84,
+"atl": 90.1,
+"tsb": -6.1,
+"tss": 0,
+"act": 1118,
+"in": 2721,
+"bal": -267,
+"w": null,
+"lm": null,
+"rr": 14.5,
+"wk": [
+{
+"n": "Motorsport - net kcal",
+"t": "53m \u00b7 0km \u00b7 HR Avg:109 Max:137 \u00b7 N/A Power \u00b7 271kcal \u00b7 N/ATSS \u00b7 Load:23 \u00b7 HR Zones: Z1:42m",
+"min": 53,
+"strength": false,
+"kcal": 271
+},
+{
+"n": "Motorsport - net kcal",
+"t": "27m \u00b7 0km \u00b7 HR Avg:115 Max:150 \u00b7 N/A Power \u00b7 159kcal \u00b7 N/ATSS \u00b7 Load:14 \u00b7 HR Zones: Z1:16m, Z2:3m",
+"min": 27,
+"strength": false,
+"kcal": 159
+},
+{
+"n": "Treadmill run - net kcal",
+"t": "50m \u00b7 11.1km \u00b7 HR Avg:165 Max:188 \u00b7 N/A Power \u00b7 688kcal \u00b7 N/ATSS \u00b7 Load:84 \u00b7 HR Zones: Z1:1m, Z2:12m, Z3:13m, Z4:23m, Z5:1m",
+"min": 50,
+"strength": false,
+"kcal": 688
+}
+],
+"open": false
+},
+{
+"date": "2026-12-11",
+"d": "12-11",
+"hrv": null,
+"rhr": null,
+"shr": null,
+"sl": null,
+"dp": null,
+"rem": null,
+"aw": null,
+"ctl": 82.1,
+"atl": 78.1,
+"tsb": 4,
 "tss": 0,
 "act": 0,
 "in": null,
 "bal": null,
 "w": null,
 "lm": null,
-"rr": 14.5,
+"rr": null,
 "wk": [],
 "open": true
 }
 ],
 "intake": {
 "2026-12-10": {
-"kcal": 220,
-"carbs": 44.5,
-"protein": 6,
-"fat": 1.5,
-"updated": "2026-12-10T10:50:00.000Z"
+"kcal": 2721,
+"carbs": 417.9,
+"protein": 157.7,
+"fat": 44.7,
+"updated": "2026-12-11T01:19:00.000Z"
 },
 "2026-12-09": {
 "kcal": 2376,
