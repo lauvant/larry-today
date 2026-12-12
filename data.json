@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-11T20:22:52+00:00",
+"generated": "2026-12-12T10:38:13+00:00",
 "rules": {
 "baseline": 1870,
 "proteinTrain": 120,
@@ -10,44 +10,6 @@
 "sleepNeed": 8.0
 },
 "days": [
-{
-"date": "2026-11-28",
-"d": "11-28",
-"hrv": 62,
-"rhr": 47,
-"shr": 53.625,
-"sl": 7.9,
-"dp": 1.4,
-"rem": 1.6,
-"aw": 1.4,
-"ctl": 84.5,
-"atl": 114.3,
-"tsb": -29.8,
-"tss": 220,
-"act": 2734,
-"in": 4604,
-"bal": 20,
-"w": null,
-"lm": null,
-"rr": 14.6,
-"wk": [
-{
-"n": "Strength - net kcal",
-"t": "41m \u00b7 0km \u00b7 HR Avg:82 Max:130 \u00b7 N/A Power \u00b7 91kcal \u00b7 5TSS \u00b7 HR Zones: Z1:41m",
-"min": 41,
-"strength": true,
-"kcal": 91
-},
-{
-"n": "Morning Ride",
-"t": "183m \u00b7 98.6km \u00b7 HR Avg:155 Max:194 \u00b7 252W NP \u00b7 2643kcal \u00b7 215TSS \u00b7 HR Zones: Z1:40m, Z2:66m, Z3:30m, Z4:24m, Z5:20m, Z6:3m \u00b7 Power Zones: Z1:57m, Z2:37m, Z3:23m, Z4:24m, Z5:27m, Z6:14m, Z7:35m",
-"min": 183,
-"strength": false,
-"kcal": 2643
-}
-],
-"open": false
-},
 {
 "date": "2026-11-29",
 "d": "11-29",
@@ -463,11 +425,11 @@
 "dp": 1.4,
 "rem": 1.5,
 "aw": 0.8,
-"ctl": 82.3,
-"atl": 79.5,
-"tsb": 2.8,
+"ctl": 82.7,
+"atl": 81.7,
+"tsb": 1,
 "tss": 0,
-"act": 153,
+"act": 417,
 "in": null,
 "bal": null,
 "w": null,
@@ -476,22 +438,52 @@
 "wk": [
 {
 "n": "Motorsport - net kcal",
+"t": "55m \u00b7 0km \u00b7 HR Avg:108 Max:132 \u00b7 N/A Power \u00b7 264kcal \u00b7 N/ATSS \u00b7 Load:24 \u00b7 HR Zones: Z1:46m",
+"min": 55,
+"strength": false,
+"kcal": 264
+},
+{
+"n": "Motorsport - net kcal",
 "t": "58m \u00b7 0km \u00b7 HR Avg:86 Max:127 \u00b7 N/A Power \u00b7 153kcal \u00b7 N/ATSS \u00b7 Load:12 \u00b7 HR Zones: Z1:15m",
 "min": 58,
 "strength": false,
 "kcal": 153
 }
 ],
+"open": false
+},
+{
+"date": "2026-12-12",
+"d": "12-12",
+"hrv": null,
+"rhr": null,
+"shr": null,
+"sl": null,
+"dp": null,
+"rem": null,
+"aw": null,
+"ctl": 80.8,
+"atl": 70.8,
+"tsb": 10,
+"tss": 0,
+"act": 0,
+"in": null,
+"bal": null,
+"w": null,
+"lm": null,
+"rr": null,
+"wk": [],
 "open": true
 }
 ],
 "intake": {
 "2026-12-11": {
-"kcal": 1106,
-"carbs": 170.5,
-"protein": 68.6,
-"fat": 17.7,
-"updated": "2026-12-11T17:16:00.000Z"
+"kcal": 1846,
+"carbs": 271.5,
+"protein": 114.6,
+"fat": 36,
+"updated": "2026-12-11T23:43:00.000Z"
 },
 "2026-12-10": {
 "kcal": 2721,
