@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-13T02:17:55+00:00",
+"generated": "2026-12-13T16:16:44+00:00",
 "rules": {
 "baseline": 1870,
 "proteinTrain": 120,
@@ -445,8 +445,8 @@
 "tsb": 10,
 "tss": 0,
 "act": 0,
-"in": null,
-"bal": null,
+"in": 1740,
+"bal": -130,
 "w": null,
 "lm": null,
 "rr": 14.3,
@@ -456,34 +456,49 @@
 {
 "date": "2026-12-13",
 "d": "12-13",
-"hrv": 46,
-"rhr": 42,
-"shr": 46.5,
-"sl": 3.8,
-"dp": 1.2,
-"rem": 0.5,
-"aw": 0.7,
-"ctl": 78.9,
-"atl": 61.4,
-"tsb": 17.5,
-"tss": 0,
-"act": 0,
+"hrv": 55,
+"rhr": 41,
+"shr": 45.375,
+"sl": 8.1,
+"dp": 1.8,
+"rem": 1.6,
+"aw": 1.6,
+"ctl": 85.3,
+"atl": 97.6,
+"tsb": -12.3,
+"tss": 156,
+"act": 1880,
 "in": null,
 "bal": null,
-"w": null,
-"lm": null,
-"rr": 14.6,
-"wk": [],
+"w": 70.8,
+"lm": 62.6,
+"rr": 14.1,
+"wk": [
+{
+"n": "Morning Ride - net kcal",
+"t": "135m \u00b7 70.0km \u00b7 HR Avg:152 Max:185 \u00b7 250W NP \u00b7 1880kcal \u00b7 156TSS \u00b7 Load:156 \u00b7 HR Zones: Z1:21m, Z2:70m, Z3:25m, Z4:15m, Z5:4m \u00b7 Power Zones: Z1:22m, Z2:54m, Z3:22m, Z4:22m, Z5:12m, Z6:4m, Z7:33m",
+"min": 135,
+"strength": false,
+"kcal": 1880
+}
+],
 "open": true
 }
 ],
 "intake": {
+"2026-12-13": {
+"kcal": 2140,
+"carbs": 356.5,
+"protein": 66.3,
+"fat": 48.4,
+"updated": "2026-12-13T14:59:00.000Z"
+},
 "2026-12-12": {
 "kcal": 1740,
 "carbs": 216.9,
 "protein": 109.8,
 "fat": 46.5,
-"updated": "2026-12-12T18:14:00.000Z"
+"updated": "2026-12-13T07:52:00.000Z"
 },
 "2026-12-11": {
 "kcal": 1846,
@@ -491,13 +506,6 @@
 "protein": 114.6,
 "fat": 36,
 "updated": "2026-12-12T11:37:00.000Z"
-},
-"2026-12-10": {
-"kcal": 2721,
-"carbs": 417.9,
-"protein": 157.7,
-"fat": 44.7,
-"updated": "2026-12-11T01:19:00.000Z"
 }
 }
 }
