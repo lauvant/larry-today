@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-14T06:34:57+00:00",
+"generated": "2026-12-15T02:39:45+00:00",
 "rules": {
 "baseline": 1870,
 "proteinTrain": 120,
@@ -10,44 +10,6 @@
 "sleepNeed": 8.0
 },
 "days": [
-{
-"date": "2026-12-01",
-"d": "12-01",
-"hrv": 80,
-"rhr": 45,
-"shr": 49,
-"sl": 8,
-"dp": 1.4,
-"rem": 1.3,
-"aw": 1.9,
-"ctl": 83.6,
-"atl": 101.1,
-"tsb": -17.5,
-"tss": 0,
-"act": 1447,
-"in": 2852,
-"bal": -445,
-"w": null,
-"lm": null,
-"rr": 14.6,
-"wk": [
-{
-"n": "Motorsport - net kcal",
-"t": "123m \u00b7 0km \u00b7 HR Avg:132 Max:153 \u00b7 N/A Power \u00b7 848kcal \u00b7 N/ATSS \u00b7 Load:104 \u00b7 HR Zones: Z1:84m, Z2:38m",
-"min": 123,
-"strength": false,
-"kcal": 848
-},
-{
-"n": "Jerez de la Frontera Hardlopen - net kcal",
-"t": "47m \u00b7 10.0km \u00b7 HR Avg:151 Max:169 \u00b7 N/A Power \u00b7 599kcal \u00b7 N/ATSS \u00b7 Load:57 \u00b7 HR Zones: Z1:2m, Z2:32m, Z3:13m",
-"min": 47,
-"strength": false,
-"kcal": 599
-}
-],
-"open": false
-},
 {
 "date": "2026-12-02",
 "d": "12-02",
@@ -456,21 +418,59 @@
 "dp": 1.4,
 "rem": 1.3,
 "aw": 1.4,
-"ctl": 83.2,
-"atl": 84.6,
-"tsb": -1.4,
+"ctl": 84.6,
+"atl": 92.5,
+"tsb": -7.9,
+"tss": 0,
+"act": 523,
+"in": null,
+"bal": null,
+"w": null,
+"lm": null,
+"rr": 14.8,
+"wk": [
+{
+"n": "Treadmill run - net kcal",
+"t": "45m \u00b7 10.5km \u00b7 HR Avg:153 Max:187 \u00b7 N/A Power \u00b7 523kcal \u00b7 N/ATSS \u00b7 Load:57 \u00b7 HR Zones: Z1:10m, Z2:15m, Z3:5m, Z4:13m",
+"min": 45,
+"strength": false,
+"kcal": 523
+}
+],
+"open": false
+},
+{
+"date": "2026-12-15",
+"d": "12-15",
+"hrv": null,
+"rhr": null,
+"shr": null,
+"sl": null,
+"dp": null,
+"rem": null,
+"aw": null,
+"ctl": 82.6,
+"atl": 80.2,
+"tsb": 2.4,
 "tss": 0,
 "act": 0,
 "in": null,
 "bal": null,
 "w": null,
 "lm": null,
-"rr": 14.8,
+"rr": null,
 "wk": [],
 "open": true
 }
 ],
 "intake": {
+"2026-12-14": {
+"kcal": 1959,
+"carbs": 277.1,
+"protein": 97.5,
+"fat": 52.7,
+"updated": "2026-12-14T20:06:00.000Z"
+},
 "2026-12-13": {
 "kcal": 3105,
 "carbs": 447.9,
@@ -484,13 +484,6 @@
 "protein": 109.8,
 "fat": 46.5,
 "updated": "2026-12-13T07:52:00.000Z"
-},
-"2026-12-11": {
-"kcal": 1846,
-"carbs": 271.5,
-"protein": 114.6,
-"fat": 36,
-"updated": "2026-12-12T11:37:00.000Z"
 }
 }
 }
