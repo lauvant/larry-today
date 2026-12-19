@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-19T06:56:47+00:00",
+"generated": "2026-12-19T12:52:21+00:00",
 "rules": {
 "baseline": 1870,
 "proteinTrain": 120,
@@ -409,8 +409,8 @@
 "act": 1710,
 "in": 3338,
 "bal": -242,
-"w": null,
-"lm": null,
+"w": 71,
+"lm": 62.6,
 "rr": 14.3,
 "wk": [
 {
@@ -440,21 +440,36 @@
 "dp": null,
 "rem": null,
 "aw": null,
-"ctl": 81,
-"atl": 73.4,
-"tsb": 7.6,
-"tss": 0,
-"act": 0,
+"ctl": 84.7,
+"atl": 94.2,
+"tsb": -9.5,
+"tss": 156,
+"act": 2244,
 "in": null,
 "bal": null,
-"w": null,
-"lm": null,
+"w": 70.6,
+"lm": 62.5,
 "rr": null,
-"wk": [],
+"wk": [
+{
+"n": "Morning Ride - net kcal",
+"t": "176m \u00b7 91.2km \u00b7 HR Avg:148 Max:167 \u00b7 219W NP \u00b7 2244kcal \u00b7 156TSS \u00b7 Load:156 \u00b7 HR Zones: Z1:19m, Z2:153m, Z3:4m \u00b7 Power Zones: Z1:23m, Z2:139m, Z3:12m, Z4:1m, Z5:1m, Z7:6m",
+"min": 176,
+"strength": false,
+"kcal": 2244
+}
+],
 "open": true
 }
 ],
 "intake": {
+"2026-12-19": {
+"kcal": 1708,
+"carbs": 338.7,
+"protein": 33.6,
+"fat": 21.7,
+"updated": "2026-12-19T12:23:00.000Z"
+},
 "2026-12-18": {
 "kcal": 3338,
 "carbs": 527.8,
@@ -468,13 +483,6 @@
 "protein": 130.3,
 "fat": 55.7,
 "updated": "2026-12-17T20:33:00.000Z"
-},
-"2026-12-16": {
-"kcal": 1523,
-"carbs": 187.3,
-"protein": 73.9,
-"fat": 49.9,
-"updated": "2026-12-16T22:24:00.000Z"
 }
 }
 }
