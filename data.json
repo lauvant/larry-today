@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-20T13:16:49+00:00",
+"generated": "2026-12-20T17:51:45+00:00",
 "rules": {
 "baseline": 1870,
 "proteinTrain": 120,
@@ -433,17 +433,24 @@
 "dp": null,
 "rem": null,
 "aw": null,
-"ctl": 84.3,
-"atl": 90.6,
-"tsb": -6.3,
+"ctl": 84.4,
+"atl": 91.5,
+"tsb": -7.1,
 "tss": 0,
-"act": 756,
+"act": 851,
 "in": null,
 "bal": null,
 "w": 70.7,
 "lm": 62.4,
 "rr": null,
 "wk": [
+{
+"n": "Gym - net kcal",
+"t": "56m \u00b7 0km \u00b7 HR Avg:78 Max:118 \u00b7 N/A Power \u00b7 95kcal \u00b7 N/ATSS \u00b7 Load:9 \u00b7 HR Zones: Z1:6m",
+"min": 56,
+"strength": true,
+"kcal": 95
+},
 {
 "n": "J\u00e1vea Run - net kcal",
 "t": "60m \u00b7 13.1km \u00b7 HR Avg:149 Max:162 \u00b7 N/A Power \u00b7 756kcal \u00b7 N/ATSS \u00b7 Load:70 \u00b7 HR Zones: Z1:2m, Z2:51m, Z3:7m",
@@ -457,11 +464,11 @@
 ],
 "intake": {
 "2026-12-20": {
-"kcal": 824,
-"carbs": 122.9,
-"protein": 20.4,
-"fat": 26.1,
-"updated": "2026-12-20T10:08:00.000Z"
+"kcal": 2185,
+"carbs": 308.8,
+"protein": 94.5,
+"fat": 59.4,
+"updated": "2026-12-20T17:41:00.000Z"
 },
 "2026-12-19": {
 "kcal": 3671,
