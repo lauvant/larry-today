@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-21T11:25:32+00:00",
+"generated": "2026-12-21T20:21:13+00:00",
 "rules": {
 "baseline": 1870,
 "proteinTrain": 120,
@@ -440,27 +440,42 @@
 "dp": null,
 "rem": null,
 "aw": null,
-"ctl": 82.5,
-"atl": 79.3,
-"tsb": 3.2,
-"tss": 0,
-"act": 0,
+"ctl": 87.7,
+"atl": 109.1,
+"tsb": -21.4,
+"tss": 224,
+"act": 2867,
 "in": null,
 "bal": null,
 "w": 71.2,
 "lm": 63.2,
 "rr": null,
-"wk": [],
+"wk": [
+{
+"n": "Afternoon Ride - net kcal",
+"t": "60m \u00b7 29.2km \u00b7 HR Avg:149 Max:164 \u00b7 214W NP \u00b7 748kcal \u00b7 51TSS \u00b7 Load:51 \u00b7 HR Zones: Z1:8m, Z2:51m, Z3:2m \u00b7 Power Zones: Z1:11m, Z2:45m, Z3:4m, Z7:2m",
+"min": 60,
+"strength": false,
+"kcal": 748
+},
+{
+"n": "Morning Ride - net kcal",
+"t": "161m \u00b7 76.9km \u00b7 HR Avg:148 Max:182 \u00b7 241W NP \u00b7 2119kcal \u00b7 173TSS \u00b7 Load:173 \u00b7 HR Zones: Z1:33m, Z2:100m, Z3:15m, Z4:10m, Z5:2m \u00b7 Power Zones: Z1:35m, Z2:58m, Z3:33m, Z4:21m, Z5:9m, Z6:5m, Z7:41m",
+"min": 161,
+"strength": false,
+"kcal": 2119
+}
+],
 "open": true
 }
 ],
 "intake": {
 "2026-12-21": {
-"kcal": 699,
-"carbs": 135.5,
-"protein": 20.6,
-"fat": 8.1,
-"updated": "2026-12-21T07:09:00.000Z"
+"kcal": 4290,
+"carbs": 770.3,
+"protein": 139.9,
+"fat": 66.9,
+"updated": "2026-12-21T18:51:00.000Z"
 },
 "2026-12-20": {
 "kcal": 2361,
