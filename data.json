@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-24T06:58:37+00:00",
+"generated": "2026-12-24T14:37:00+00:00",
 "rules": {
 "baseline": 1870,
 "proteinTrain": 120,
@@ -441,21 +441,43 @@
 "dp": null,
 "rem": null,
 "aw": null,
-"ctl": 87.9,
-"atl": 98.8,
-"tsb": -10.9,
+"ctl": 89.6,
+"atl": 108.7,
+"tsb": -19.1,
 "tss": 0,
-"act": 0,
+"act": 847,
 "in": null,
 "bal": null,
 "w": null,
 "lm": null,
 "rr": null,
-"wk": [],
+"wk": [
+{
+"n": "Gym - net kcal",
+"t": "62m \u00b7 0km \u00b7 HR Avg:72 Max:118 \u00b7 N/A Power \u00b7 65kcal \u00b7 N/ATSS \u00b7 Load:8 \u00b7 HR Zones: Z1:3m",
+"min": 62,
+"strength": true,
+"kcal": 65
+},
+{
+"n": "Waiblingen Run - net kcal",
+"t": "64m \u00b7 13.3km \u00b7 HR Avg:145 Max:175 \u00b7 N/A Power \u00b7 782kcal \u00b7 N/ATSS \u00b7 Load:67 \u00b7 HR Zones: Z1:12m, Z2:47m, Z3:4m",
+"min": 64,
+"strength": false,
+"kcal": 782
+}
+],
 "open": true
 }
 ],
 "intake": {
+"2026-12-24": {
+"kcal": 1510,
+"carbs": 276.8,
+"protein": 52.3,
+"fat": 21.2,
+"updated": "2026-12-24T14:26:00.000Z"
+},
 "2026-12-23": {
 "kcal": 2023,
 "carbs": 206.5,
@@ -469,13 +491,6 @@
 "protein": 141.5,
 "fat": 84.5,
 "updated": "2026-12-22T21:04:00.000Z"
-},
-"2026-12-21": {
-"kcal": 4472,
-"carbs": 800.1,
-"protein": 145.8,
-"fat": 71.1,
-"updated": "2026-12-21T21:21:00.000Z"
 }
 }
 }
