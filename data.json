@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-24T20:13:33+00:00",
+"generated": "2026-12-25T00:13:22+00:00",
 "rules": {
 "baseline": 1870,
 "proteinTrain": 120,
@@ -10,44 +10,6 @@
 "sleepNeed": 8.0
 },
 "days": [
-{
-"date": "2026-12-11",
-"d": "12-11",
-"hrv": 58,
-"rhr": 43,
-"shr": 46.25,
-"sl": 7.5,
-"dp": 1.4,
-"rem": 1.5,
-"aw": 0.8,
-"ctl": 82.7,
-"atl": 81.7,
-"tsb": 1,
-"tss": 0,
-"act": 417,
-"in": 1846,
-"bal": -441,
-"w": null,
-"lm": null,
-"rr": 14.3,
-"wk": [
-{
-"n": "Motorsport - net kcal",
-"t": "55m \u00b7 0km \u00b7 HR Avg:108 Max:132 \u00b7 N/A Power \u00b7 264kcal \u00b7 N/ATSS \u00b7 Load:24 \u00b7 HR Zones: Z1:46m",
-"min": 55,
-"strength": false,
-"kcal": 264
-},
-{
-"n": "Motorsport - net kcal",
-"t": "58m \u00b7 0km \u00b7 HR Avg:86 Max:127 \u00b7 N/A Power \u00b7 153kcal \u00b7 N/ATSS \u00b7 Load:12 \u00b7 HR Zones: Z1:15m",
-"min": 58,
-"strength": false,
-"kcal": 153
-}
-],
-"open": false
-},
 {
 "date": "2026-12-12",
 "d": "12-12",
@@ -446,8 +408,8 @@
 "tsb": -19.1,
 "tss": 0,
 "act": 847,
-"in": null,
-"bal": null,
+"in": 2348,
+"bal": -369,
 "w": null,
 "lm": null,
 "rr": null,
@@ -467,6 +429,29 @@
 "kcal": 782
 }
 ],
+"open": false
+},
+{
+"date": "2026-12-25",
+"d": "12-25",
+"hrv": null,
+"rhr": null,
+"shr": null,
+"sl": null,
+"dp": null,
+"rem": null,
+"aw": null,
+"ctl": 87.5,
+"atl": 94.2,
+"tsb": -6.7,
+"tss": 0,
+"act": 0,
+"in": null,
+"bal": null,
+"w": null,
+"lm": null,
+"rr": null,
+"wk": [],
 "open": true
 }
 ],
@@ -476,7 +461,7 @@
 "carbs": 373.9,
 "protein": 97.1,
 "fat": 51.3,
-"updated": "2026-12-24T18:08:00.000Z"
+"updated": "2026-12-24T21:42:00.000Z"
 },
 "2026-12-23": {
 "kcal": 2023,
