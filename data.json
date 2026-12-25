@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-25T12:49:32+00:00",
+"generated": "2026-12-25T19:05:37+00:00",
 "rules": {
 "baseline": 1870,
 "proteinTrain": 120,
@@ -441,17 +441,38 @@
 "dp": null,
 "rem": null,
 "aw": null,
-"ctl": 88.6,
-"atl": 100.6,
-"tsb": -12,
+"ctl": 89.7,
+"atl": 106.7,
+"tsb": -17,
 "tss": 0,
-"act": 63,
+"act": 1167,
 "in": null,
 "bal": null,
 "w": null,
 "lm": null,
 "rr": null,
 "wk": [
+{
+"n": "Treadmill run - net kcal",
+"t": "30m \u00b7 6.4km \u00b7 HR Avg:137 Max:143 \u00b7 N/A Power \u00b7 314kcal \u00b7 N/ATSS \u00b7 Load:25 \u00b7 HR Zones: Z1:25m, Z2:5m",
+"min": 30,
+"strength": false,
+"kcal": 314
+},
+{
+"n": "Indoorroeien - net kcal",
+"t": "20m \u00b7 0km \u00b7 HR Avg:137 Max:151 \u00b7 N/A Power \u00b7 220kcal \u00b7 N/ATSS \u00b7 Load:15 \u00b7 HR Zones: Z1:8m, Z2:12m",
+"min": 20,
+"strength": false,
+"kcal": 220
+},
+{
+"n": "Indoorcycling - net kcal",
+"t": "61m \u00b7 0km \u00b7 HR Avg:136 Max:149 \u00b7 N/A Power \u00b7 570kcal \u00b7 N/ATSS \u00b7 Load:44 \u00b7 HR Zones: Z1:34m, Z2:26m",
+"min": 61,
+"strength": false,
+"kcal": 570
+},
 {
 "n": "Strength - net kcal",
 "t": "46m \u00b7 0km \u00b7 HR Avg:74 Max:120 \u00b7 N/A Power \u00b7 63kcal \u00b7 N/ATSS \u00b7 Load:6 \u00b7 HR Zones: Z1:5m",
@@ -465,11 +486,11 @@
 ],
 "intake": {
 "2026-12-25": {
-"kcal": 494,
-"carbs": 78.9,
-"protein": 19.9,
-"fat": 9.9,
-"updated": "2026-12-25T08:40:00.000Z"
+"kcal": 2037,
+"carbs": 319,
+"protein": 99.2,
+"fat": 37.7,
+"updated": "2026-12-25T18:19:00.000Z"
 },
 "2026-12-24": {
 "kcal": 2348,
