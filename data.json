@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-25T05:56:17+00:00",
+"generated": "2026-12-25T12:49:32+00:00",
 "rules": {
 "baseline": 1870,
 "proteinTrain": 120,
@@ -441,21 +441,36 @@
 "dp": null,
 "rem": null,
 "aw": null,
-"ctl": 87.5,
-"atl": 94.2,
-"tsb": -6.7,
+"ctl": 88.6,
+"atl": 100.6,
+"tsb": -12,
 "tss": 0,
-"act": 0,
+"act": 63,
 "in": null,
 "bal": null,
 "w": null,
 "lm": null,
 "rr": null,
-"wk": [],
+"wk": [
+{
+"n": "Strength - net kcal",
+"t": "46m \u00b7 0km \u00b7 HR Avg:74 Max:120 \u00b7 N/A Power \u00b7 63kcal \u00b7 N/ATSS \u00b7 Load:6 \u00b7 HR Zones: Z1:5m",
+"min": 46,
+"strength": true,
+"kcal": 63
+}
+],
 "open": true
 }
 ],
 "intake": {
+"2026-12-25": {
+"kcal": 494,
+"carbs": 78.9,
+"protein": 19.9,
+"fat": 9.9,
+"updated": "2026-12-25T08:40:00.000Z"
+},
 "2026-12-24": {
 "kcal": 2348,
 "carbs": 373.9,
@@ -469,13 +484,6 @@
 "protein": 116.1,
 "fat": 71.3,
 "updated": "2026-12-23T20:12:00.000Z"
-},
-"2026-12-22": {
-"kcal": 4336,
-"carbs": 735.3,
-"protein": 141.5,
-"fat": 84.5,
-"updated": "2026-12-22T21:04:00.000Z"
 }
 }
 }
