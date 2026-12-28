@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-28T00:21:13+00:00",
+"generated": "2026-12-28T07:03:23+00:00",
 "rules": {
 "baseline": 1870,
 "proteinTrain": 120,
@@ -444,8 +444,8 @@
 "tsb": -1.4,
 "tss": 0,
 "act": 0,
-"in": null,
-"bal": null,
+"in": 1274,
+"bal": -596,
 "w": null,
 "lm": null,
 "rr": null,
@@ -462,21 +462,43 @@
 "dp": null,
 "rem": null,
 "aw": null,
-"ctl": 85.2,
-"atl": 76.8,
-"tsb": 8.4,
+"ctl": 86.7,
+"atl": 85.5,
+"tsb": 1.2,
 "tss": 0,
-"act": 0,
+"act": 696,
 "in": null,
 "bal": null,
 "w": null,
 "lm": null,
 "rr": null,
-"wk": [],
+"wk": [
+{
+"n": "Treadmill run - net kcal",
+"t": "49m \u00b7 10.7km \u00b7 HR Avg:143 Max:155 \u00b7 N/A Power \u00b7 552kcal \u00b7 N/ATSS \u00b7 Load:49 \u00b7 HR Zones: Z1:7m, Z2:42m",
+"min": 49,
+"strength": false,
+"kcal": 552
+},
+{
+"n": "Strength - net kcal",
+"t": "45m \u00b7 0km \u00b7 HR Avg:90 Max:153 \u00b7 N/A Power \u00b7 144kcal \u00b7 N/ATSS \u00b7 Load:12 \u00b7 HR Zones: Z1:15m, Z2:1m",
+"min": 45,
+"strength": true,
+"kcal": 144
+}
+],
 "open": true
 }
 ],
 "intake": {
+"2026-12-28": {
+"kcal": 1380,
+"carbs": 215.4,
+"protein": 57.6,
+"fat": 31.6,
+"updated": "2026-12-28T06:40:00.000Z"
+},
 "2026-12-27": {
 "kcal": 1274,
 "carbs": 167.3,
@@ -490,13 +512,6 @@
 "protein": 117,
 "fat": 40.3,
 "updated": "2026-12-26T22:12:00.000Z"
-},
-"2026-12-25": {
-"kcal": 2233,
-"carbs": 339.8,
-"protein": 117.8,
-"fat": 41.6,
-"updated": "2026-12-25T21:35:00.000Z"
 }
 }
 }
