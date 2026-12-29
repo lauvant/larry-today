@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-28T17:41:13+00:00",
+"generated": "2026-12-29T01:15:28+00:00",
 "rules": {
 "baseline": 1870,
 "proteinTrain": 120,
@@ -10,29 +10,6 @@
 "sleepNeed": 8.0
 },
 "days": [
-{
-"date": "2026-12-15",
-"d": "12-15",
-"hrv": 63,
-"rhr": 42,
-"shr": 44.75,
-"sl": 4,
-"dp": 0.8,
-"rem": 0.7,
-"aw": 0.7,
-"ctl": 82.6,
-"atl": 80.2,
-"tsb": 2.4,
-"tss": 0,
-"act": 0,
-"in": 2174,
-"bal": 304,
-"w": null,
-"lm": null,
-"rr": 13.8,
-"wk": [],
-"open": false
-},
 {
 "date": "2026-12-16",
 "d": "12-16",
@@ -467,8 +444,8 @@
 "tsb": 1.2,
 "tss": 0,
 "act": 696,
-"in": null,
-"bal": null,
+"in": 2466,
+"bal": -100,
 "w": null,
 "lm": null,
 "rr": null,
@@ -488,6 +465,29 @@
 "kcal": 144
 }
 ],
+"open": false
+},
+{
+"date": "2026-12-29",
+"d": "12-29",
+"hrv": null,
+"rhr": null,
+"shr": null,
+"sl": null,
+"dp": null,
+"rem": null,
+"aw": null,
+"ctl": 84.7,
+"atl": 74.1,
+"tsb": 10.6,
+"tss": 0,
+"act": 0,
+"in": null,
+"bal": null,
+"w": null,
+"lm": null,
+"rr": null,
+"wk": [],
 "open": true
 }
 ],
@@ -497,7 +497,7 @@
 "carbs": 336.4,
 "protein": 110.6,
 "fat": 75.1,
-"updated": "2026-12-28T12:55:00.000Z"
+"updated": "2026-12-28T23:36:00.000Z"
 },
 "2026-12-27": {
 "kcal": 1274,
