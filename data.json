@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-30T02:50:47+00:00",
+"generated": "2026-12-30T10:00:05+00:00",
 "rules": {
 "baseline": 1870,
 "proteinTrain": 120,
@@ -477,27 +477,42 @@
 "dp": null,
 "rem": null,
 "aw": null,
-"ctl": 82.7,
-"atl": 64.2,
-"tsb": 18.5,
+"ctl": 83.5,
+"atl": 69,
+"tsb": 14.5,
 "tss": 0,
-"act": 0,
+"act": 483,
 "in": null,
 "bal": null,
 "w": null,
 "lm": null,
 "rr": null,
-"wk": [],
+"wk": [
+{
+"n": "Indoorcycling - net kcal",
+"t": "60m \u00b7 0km \u00b7 HR Avg:125 Max:151 \u00b7 N/A Power \u00b7 439kcal \u00b7 N/ATSS \u00b7 Load:32 \u00b7 HR Zones: Z1:58m",
+"min": 60,
+"strength": false,
+"kcal": 439
+},
+{
+"n": "Strength - net kcal",
+"t": "29m \u00b7 0km \u00b7 HR Avg:74 Max:125 \u00b7 N/A Power \u00b7 44kcal \u00b7 N/ATSS \u00b7 Load:4 \u00b7 HR Zones: Z1:2m",
+"min": 29,
+"strength": true,
+"kcal": 44
+}
+],
 "open": true
 }
 ],
 "intake": {
 "2026-12-30": {
-"kcal": 498,
-"carbs": 80.5,
-"protein": 16.7,
-"fat": 11.7,
-"updated": "2026-12-30T01:16:00.000Z"
+"kcal": 1116,
+"carbs": 145.2,
+"protein": 58.8,
+"fat": 32.4,
+"updated": "2026-12-30T07:57:00.000Z"
 },
 "2026-12-29": {
 "kcal": 1378,
