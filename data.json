@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-31T10:43:02+00:00",
+"generated": "2026-12-31T18:12:13+00:00",
 "rules": {
 "baseline": 1870,
 "proteinTrain": 120,
@@ -482,8 +482,8 @@
 "tsb": 15,
 "tss": 0,
 "act": 618,
-"in": null,
-"bal": null,
+"in": 1725,
+"bal": -763,
 "w": null,
 "lm": null,
 "rr": null,
@@ -508,11 +508,11 @@
 ],
 "intake": {
 "2026-12-31": {
-"kcal": 955,
-"carbs": 166,
-"protein": 25.1,
-"fat": 21.9,
-"updated": "2026-12-31T08:24:00.000Z"
+"kcal": 1725,
+"carbs": 236.5,
+"protein": 69.9,
+"fat": 56.2,
+"updated": "2026-12-31T15:35:00.000Z"
 },
 "2026-12-30": {
 "kcal": 1938,
