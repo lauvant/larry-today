@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-31T03:12:21+00:00",
+"generated": "2026-12-31T10:43:02+00:00",
 "rules": {
 "baseline": 1870,
 "proteinTrain": 120,
@@ -452,14 +452,14 @@
 "wk": [
 {
 "n": "Indoorcycling - net kcal",
-"t": "60m \u00b7 0km \u00b7 HR Avg:125 Max:151 \u00b7 N/A Power \u00b7 439kcal \u00b7 N/ATSS \u00b7 Load:32 \u00b7 HR Zones: Z1:58m",
+"t": "60m \u00b7 0km \u00b7 HR Avg:125 Max:151 \u00b7 N/A Power \u00b7 439kcal \u00b7 N/ATSS \u00b7 Load:32 \u00b7 Start:11:30-12:30 \u00b7 HR Zones: Z1:58m",
 "min": 60,
 "strength": false,
 "kcal": 439
 },
 {
 "n": "Strength - net kcal",
-"t": "29m \u00b7 0km \u00b7 HR Avg:74 Max:125 \u00b7 N/A Power \u00b7 44kcal \u00b7 N/ATSS \u00b7 Load:4 \u00b7 HR Zones: Z1:2m",
+"t": "29m \u00b7 0km \u00b7 HR Avg:74 Max:125 \u00b7 N/A Power \u00b7 44kcal \u00b7 N/ATSS \u00b7 Load:4 \u00b7 Start:11:01-11:30 \u00b7 HR Zones: Z1:2m",
 "min": 29,
 "strength": true,
 "kcal": 44
@@ -477,11 +477,11 @@
 "dp": null,
 "rem": null,
 "aw": null,
-"ctl": 82.9,
-"atl": 67.4,
-"tsb": 15.5,
+"ctl": 83,
+"atl": 68,
+"tsb": 15,
 "tss": 0,
-"act": 581,
+"act": 618,
 "in": null,
 "bal": null,
 "w": null,
@@ -489,8 +489,15 @@
 "rr": null,
 "wk": [
 {
+"n": "Gym - net kcal",
+"t": "36m \u00b7 0km \u00b7 HR Avg:72 Max:111 \u00b7 N/A Power \u00b7 37kcal \u00b7 N/ATSS \u00b7 Load:5 \u00b7 Start:15:38-16:14 \u00b7 HR Zones: Z1:1m",
+"min": 36,
+"strength": true,
+"kcal": 37
+},
+{
 "n": "Treadmill run - net kcal",
-"t": "50m \u00b7 10.9km \u00b7 HR Avg:145 Max:158 \u00b7 N/A Power \u00b7 581kcal \u00b7 N/ATSS \u00b7 Load:52 \u00b7 HR Zones: Z1:9m, Z2:37m, Z3:3m",
+"t": "50m \u00b7 10.9km \u00b7 HR Avg:145 Max:158 \u00b7 N/A Power \u00b7 581kcal \u00b7 N/ATSS \u00b7 Load:52 \u00b7 Start:08:02-08:55 \u00b7 HR Zones: Z1:9m, Z2:37m, Z3:3m",
 "min": 50,
 "strength": false,
 "kcal": 581
@@ -501,11 +508,11 @@
 ],
 "intake": {
 "2026-12-31": {
-"kcal": 800,
-"carbs": 136.5,
-"protein": 23.1,
-"fat": 17.8,
-"updated": "2026-12-31T03:00:00.000Z"
+"kcal": 955,
+"carbs": 166,
+"protein": 25.1,
+"fat": 21.9,
+"updated": "2026-12-31T08:24:00.000Z"
 },
 "2026-12-30": {
 "kcal": 1938,
