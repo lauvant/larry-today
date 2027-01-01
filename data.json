@@ -1,5 +1,5 @@
 {
-"generated": "2027-01-01T04:00:03+00:00",
+"generated": "2027-01-01T12:14:08+00:00",
 "rules": {
 "baseline": 1870,
 "proteinTrain": 120,
@@ -443,13 +443,20 @@
 "atl": 68,
 "tsb": 15,
 "tss": 0,
-"act": 618,
+"act": 637,
 "in": 1725,
-"bal": -763,
+"bal": -782,
 "w": null,
 "lm": null,
 "rr": null,
 "wk": [
+{
+"n": "Badung Walk - net kcal",
+"t": "18m \u00b7 0.8km \u00b7 HR Avg:69 Max:91 \u00b7 N/A Power \u00b7 19kcal \u00b7 N/ATSS \u00b7 Load:2 \u00b7 Start:23:37-23:55",
+"min": 18,
+"strength": false,
+"kcal": 19
+},
 {
 "n": "Gym - net kcal",
 "t": "36m \u00b7 0km \u00b7 HR Avg:72 Max:111 \u00b7 N/A Power \u00b7 37kcal \u00b7 N/ATSS \u00b7 Load:5 \u00b7 Start:15:38-16:14 \u00b7 HR Zones: Z1:1m",
@@ -477,9 +484,9 @@
 "dp": null,
 "rem": null,
 "aw": null,
-"ctl": 83.7,
-"atl": 73.8,
-"tsb": 9.9,
+"ctl": 83.9,
+"atl": 74.8,
+"tsb": 9.1,
 "tss": 0,
 "act": 1584,
 "in": null,
@@ -515,11 +522,11 @@
 ],
 "intake": {
 "2027-01-01": {
-"kcal": 1461,
-"carbs": 270.1,
-"protein": 45.2,
-"fat": 25.4,
-"updated": "2027-01-01T03:22:00.000Z"
+"kcal": 2281,
+"carbs": 376.9,
+"protein": 87.9,
+"fat": 49,
+"updated": "2027-01-01T07:59:00.000Z"
 },
 "2026-12-31": {
 "kcal": 1725,
