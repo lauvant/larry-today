@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-31T23:30:49+00:00",
+"generated": "2027-01-01T04:00:03+00:00",
 "rules": {
 "baseline": 1870,
 "proteinTrain": 120,
@@ -477,27 +477,49 @@
 "dp": null,
 "rem": null,
 "aw": null,
-"ctl": 81,
-"atl": 58.9,
-"tsb": 22.1,
+"ctl": 83.7,
+"atl": 73.8,
+"tsb": 9.9,
 "tss": 0,
-"act": 0,
+"act": 1584,
 "in": null,
 "bal": null,
 "w": null,
 "lm": null,
 "rr": null,
-"wk": [],
+"wk": [
+{
+"n": "Badung Run - net kcal",
+"t": "64m \u00b7 12.6km \u00b7 HR Avg:169 Max:183 \u00b7 N/A Power \u00b7 853kcal \u00b7 N/ATSS \u00b7 Load:119 \u00b7 Start:09:48-11:04 \u00b7 HR Zones: Z1:1m, Z2:2m, Z3:26m, Z4:35m",
+"min": 64,
+"strength": false,
+"kcal": 853
+},
+{
+"n": "Indoorcycling - net kcal",
+"t": "45m \u00b7 0km \u00b7 HR Avg:146 Max:159 \u00b7 N/A Power \u00b7 542kcal \u00b7 N/ATSS \u00b7 Load:42 \u00b7 Start:08:59-09:44 \u00b7 HR Zones: Z1:6m, Z2:39m",
+"min": 45,
+"strength": false,
+"kcal": 542
+},
+{
+"n": "Strength - net kcal",
+"t": "59m \u00b7 0km \u00b7 HR Avg:91 Max:143 \u00b7 N/A Power \u00b7 189kcal \u00b7 N/ATSS \u00b7 Load:17 \u00b7 Start:07:59-08:58 \u00b7 HR Zones: Z1:15m, Z2:1m",
+"min": 59,
+"strength": true,
+"kcal": 189
+}
+],
 "open": true
 }
 ],
 "intake": {
 "2027-01-01": {
-"kcal": 837,
-"carbs": 162.9,
-"protein": 16.2,
-"fat": 14.4,
-"updated": "2026-12-31T23:29:00.000Z"
+"kcal": 1461,
+"carbs": 270.1,
+"protein": 45.2,
+"fat": 25.4,
+"updated": "2027-01-01T03:22:00.000Z"
 },
 "2026-12-31": {
 "kcal": 1725,
