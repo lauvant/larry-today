@@ -1,5 +1,5 @@
 {
-"generated": "2027-01-02T00:57:22+00:00",
+"generated": "2027-01-02T07:25:13+00:00",
 "rules": {
 "baseline": 1870,
 "proteinTrain": 120,
@@ -498,41 +498,49 @@
 "dp": null,
 "rem": null,
 "aw": null,
-"ctl": 81.9,
-"atl": 64.9,
-"tsb": 17,
+"ctl": 83.5,
+"atl": 74.2,
+"tsb": 9.3,
 "tss": 0,
-"act": 0,
+"act": 771,
 "in": null,
 "bal": null,
 "w": null,
 "lm": null,
 "rr": null,
-"wk": [],
+"wk": [
+{
+"n": "Treadmill run - net kcal",
+"t": "59m \u00b7 13.2km \u00b7 HR Avg:161 Max:189 \u00b7 N/A Power \u00b7 771kcal \u00b7 N/ATSS \u00b7 Load:90 \u00b7 Start:12:14-13:15 \u00b7 HR Zones: Z1:10m, Z2:6m, Z3:22m, Z4:19m, Z5:2m",
+"min": 59,
+"strength": false,
+"kcal": 771
+}
+],
 "open": true
 }
 ],
 "intake": {
+"DUPLICATE of 2027-01-02 (coach error, data moved to the first row) - to delete": {
+"kcal": null,
+"carbs": null,
+"protein": null,
+"fat": null,
+"updated": "2027-01-02T02:49:00.000Z"
+},
+"2027-01-02": {
+"kcal": 1509,
+"carbs": 283.6,
+"protein": 24.2,
+"fat": 29.9,
+"updated": "2027-01-02T06:27:00.000Z"
+},
 "2027-01-01": {
 "kcal": 3016,
 "carbs": 466.9,
 "protein": 122.9,
 "fat": 73.8,
 "updated": "2027-01-01T15:01:00.000Z"
-},
-"2026-12-31": {
-"kcal": 1725,
-"carbs": 236.5,
-"protein": 69.9,
-"fat": 56.2,
-"updated": "2026-12-31T15:35:00.000Z"
-},
-"2026-12-30": {
-"kcal": 1938,
-"carbs": 265.2,
-"protein": 90.3,
-"fat": 56.8,
-"updated": "2026-12-30T13:12:00.000Z"
 }
 }
 }
